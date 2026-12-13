@@ -75,6 +75,17 @@ Linear Regression outperformed Decision Tree across all four evaluation metrics.
 | Decision Tree 2026 | 38,170 |
 
 These figures represent model estimates rather than confirmed construction activity.
+## Data Visualisations
+
+### European Housing Trends
+
+![European Housing Trends](visualisations/eu_housing_trends.png)
+
+### Predictions for 2026
+
+![Housing Forecast](visualisations/housing_forecast_2026.png)
+
+[View all project visualisations](visualisations/README.md)
 
 ## Future Development
 
